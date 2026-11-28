@@ -73,7 +73,7 @@ Othello/
 ### Build and run
 
 ```powershell
-git clone <repo-url>
+git clone https://github.com/George3235/Othello.git
 cd Othello
 dotnet build Othello.sln -c Release
 dotnet run --project Othello.csproj
